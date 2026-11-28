@@ -14,6 +14,7 @@ public class Edge<V> implements Comparable<Edge<V>> {
 
   @Override
   public int compareTo(Edge<V> other) {
-    return Double.compare(this.weight, other.weight);
+    // TODO: Implement me
+    throw new UnsupportedOperationException("TODO: Implement me");
   }
 }
