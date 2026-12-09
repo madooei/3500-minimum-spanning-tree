@@ -46,9 +46,6 @@ code/
         MinimumSpanningTreeTest.java  # the scenarios both algorithms share
         PrimTest.java                 # runs them against Prim, plus Prim's own tests
         KruskalTest.java              # runs them against Kruskal, plus Kruskal's own tests
-      set/
-        SetTest.java                  # unchanged copy of the course Set contract suite
-        HashSetTest.java              # runs it against HashSet
   scripts/
     test.sh                           # compile and run the JUnit tests
     run.sh                            # compile and run one demo
@@ -66,6 +63,6 @@ code/
 - `spanningtree.Prim` — `minimumSpanningTree` returns a minimum spanning tree as a graph, grown from the first vertex the graph gives. The frontier is an `ArrayHeap` of the edges that leave the tree. An edge whose other end is already in the tree is skipped. The loop stops once it has taken $|V| - 1$ edges.
 - `spanningtree.Kruskal` — `minimumSpanningTree` returns a minimum spanning tree as a graph. It collects each undirected edge once into an `ArrayHeap`, adds every vertex to the tree, and takes the edges from the cheapest to the costliest. It skips an edge when `BreadthFirst.search` on the tree reaches its other endpoint. The loop stops once it has taken $|V| - 1$ edges.
 - `spanningtree.MinimumSpanningTreeTest` — the scenarios both algorithms share. Both algorithms assume the graph is not null, not empty, undirected, weighted, and connected. `PrimTest` and `KruskalTest` each run the scenarios against one algorithm, and each adds a test that only that algorithm has.
-- `set.HashSet` — the hash set from the chapter on separate chaining, copied unchanged. `set.HashSetTest` is copied with it.
+- `set.HashSet` — the hash set from the chapter on separate chaining, copied unchanged.
 - `demo.PrimDemo` — runs `Prim.minimumSpanningTree` on the chapter's six-vertex example graph.
 - `demo.KruskalDemo` — runs `Kruskal.minimumSpanningTree` on the same graph.
